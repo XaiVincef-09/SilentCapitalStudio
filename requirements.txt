@@ -1,0 +1,4 @@
+moviepy>=2.0
+pillow
+numpy
+faster-whisper

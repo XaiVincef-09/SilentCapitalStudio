@@ -1,0 +1,63 @@
+{
+  "base_dir": "C:/SilentCapital",
+  "output_dir": "Output",
+  "ambient_file": "dark_ambient.mp3",
+  "voice_file_pattern": "{id}_voice.mp3",
+  "sheet_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSIRuffnvKwboWnRiHyhJ-ye3B3luBNEe3AmHu1g4g4rByFSYfN52jablRnVXi8wDXS3WBAdI8ghTAX/pub?gid=0&single=true&output=csv",
+  "local_sheet_csv": "",
+  "columns": {
+    "id": [
+      "ID",
+      "Short ID"
+    ],
+    "hook": [
+      "Title",
+      "Hook"
+    ],
+    "script": [
+      "Script",
+      "Voiceover Script"
+    ],
+    "visual_prompts": [
+      "Visual Prompts"
+    ],
+    "status": [
+      "Audio_Status",
+      "Status"
+    ],
+    "audio_url": [
+      "Drive_Audio_ID",
+      "Audio Link",
+      "Audio Output Link"
+    ]
+  },
+  "whisper_model": "small.en",
+  "sfx": true,
+  "bitrate": "12M",
+  "pexels_api_key": "",
+  "google_ai_studio_api_key": "",
+  "clips": {
+    "auto_fetch_on_render": false,
+    "max_scenes": 8,
+    "default_scenes": 7,
+    "min_clip_seconds": 3,
+    "fallback_queries": [
+      "luxury city night",
+      "money cash dark",
+      "businessman silhouette",
+      "gold particles dark",
+      "stock market screen",
+      "dark office window"
+    ],
+    "pexels_base_url": ""
+  },
+  "veo": {
+    "enabled": false,
+    "slots": [
+      "hook",
+      "ending"
+    ],
+    "model": "veo-3.0-fast-generate-001",
+    "style_suffix": "vertical 9:16, cinematic, dark moody lighting, gold and emerald accents, no text, no logos"
+  }
+}
